@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Finance Blog. Ravi Wadan.</title>
+  <meta name="description" content="Cornerstone posts on personal finance, investing, retirement, Roth IRA, and starting your money plan. By Ravi Wadan, former institutional investor.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --navy: #0E1B2C; --navy-soft: #1B2A40; --emerald: #10B981; --emerald-deep: #047857; --cream: #FAF9F5; --bone: #F0EDE3; --ink: #111827; --ink-soft: #4B5563; --line: #E5E0D2; --gold: #D4A954; --white: #FFFFFF; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; color: var(--ink); background: var(--cream); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+    header { position: sticky; top: 0; z-index: 50; background: rgba(250, 249, 245, 0.95); backdrop-filter: blur(8px); padding: 16px 0; border-bottom: 1px solid var(--line); }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { color: var(--navy); font-family: 'Source Serif 4', serif; font-size: 22px; font-weight: 700; letter-spacing: -0.5px; }
+    .brand span { color: var(--emerald); }
+    .nav-links { display: flex; gap: 28px; font-size: 14px; font-weight: 500; }
+    .nav-links a { color: var(--ink); transition: color 0.2s; }
+    .nav-links a:hover { color: var(--emerald); }
+    .cta-btn { background: var(--emerald); color: var(--white); padding: 10px 20px; border-radius: 6px; font-size: 14px; font-weight: 600; transition: all 0.2s; }
+    .cta-btn:hover { background: var(--emerald-deep); }
+    @media (max-width: 900px) { .nav-links { display: none; } }
+    .hero { padding: 80px 0 60px; background: linear-gradient(135deg, var(--cream) 0%, var(--bone) 100%); text-align: center; }
+    .breadcrumb { font-size: 13px; color: var(--ink-soft); margin-bottom: 20px; }
+    .breadcrumb a { color: var(--emerald-deep); }
+    .hero h1 { font-family: 'Source Serif 4', serif; font-size: clamp(36px, 5vw, 56px); font-weight: 600; color: var(--navy); margin-bottom: 16px; letter-spacing: -0.5px; }
+    .hero p { font-size: 18px; color: var(--ink-soft); max-width: 640px; margin: 0 auto; }
+    .posts-section { padding: 80px 0; }
+    .posts-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
+    @media (max-width: 800px) { .posts-grid { grid-template-columns: 1fr; } }
+    .post-card { background: var(--white); border-radius: 12px; overflow: hidden; transition: all 0.3s; border: 1px solid var(--line); display: flex; flex-direction: column; }
+    .post-card:hover { border-color: var(--emerald); transform: translateY(-4px); box-shadow: 0 16px 40px rgba(14, 27, 44, 0.1); }
+    .post-vis { aspect-ratio: 16/9; padding: 32px; display: flex; flex-direction: column; justify-content: space-between; color: var(--white); }
+    .post-vis.v1 { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-soft) 100%); }
+    .post-vis.v2 { background: linear-gradient(135deg, var(--emerald) 0%, var(--emerald-deep) 100%); }
+    .post-vis.v3 { background: linear-gradient(135deg, var(--gold) 0%, #A8843E 100%); }
+    .post-vis-num { font-family: 'Source Serif 4', serif; font-size: 72px; font-weight: 700; line-height: 1; opacity: 0.3; }
+    .post-vis-cluster { font-size: 11px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; opacity: 0.85; }
+    .post-body { padding: 32px; flex: 1; display: flex; flex-direction: column; }
+    .post-meta { display: flex; gap: 16px; font-size: 12px; color: var(--ink-soft); letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 14px; }
+    .post-meta strong { color: var(--emerald-deep); }
+    .post-card h2 { font-family: 'Source Serif 4', serif; font-size: 26px; font-weight: 600; color: var(--navy); margin-bottom: 14px; line-height: 1.25; }
+    .post-card p { color: var(--ink-soft); font-size: 15px; margin-bottom: 24px; flex: 1; }
+    .post-cta { font-size: 13px; font-weight: 600; letter-spacing: 0.5px; color: var(--emerald-deep); }
+    footer { background: #050B14; color: rgba(255,255,255,0.65); padding: 48px 0 24px; text-align: center; font-size: 14px; }
+    footer .foot-brand { font-family: 'Source Serif 4', serif; font-size: 22px; color: var(--white); margin-bottom: 12px; font-weight: 700; }
+    footer .foot-brand span { color: var(--emerald); }
+    footer a { color: var(--emerald); }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="../" class="brand">Ravi <span>Wadan</span></a>
+    <nav class="nav-links">
+      <a href="../#blog">Free Resources</a>
+      <a href="./">Blog</a>
+      <a href="../#about">About</a>
+      <a href="../#analysis">SEO Analysis</a>
+      <a href="../#coaching">Coaching</a>
+    </nav>
+    <a href="../#newsletter" class="cta-btn">Join Newsletter</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="../">Home</a> · Blog</div>
+    <h1>The Personal Finance Blog</h1>
+    <p>Cornerstone posts. Real benchmarks. Math first, hype never. Bookmark them and come back as your situation changes.</p>
+  </div>
+</section>
+
+<section class="posts-section">
+  <div class="container">
+    <div class="posts-grid">
+
+      <a href="retirement-savings-by-age/" class="post-card">
+        <div class="post-vis v1">
+          <div class="post-vis-cluster">Build Real Wealth · 12 min read</div>
+          <div class="post-vis-num">01</div>
+        </div>
+        <div class="post-body">
+          <div class="post-meta">Retirement Strategy · <strong>Most Read</strong></div>
+          <h2>How Much You Should Have Saved at 30, 40, and 50 (Real Benchmarks)</h2>
+          <p>The median 30-year-old has $92K saved. The average is $275K. Why the gap is so wide, what the right benchmark actually is for your income, and what to do if you're behind.</p>
+          <span class="post-cta">Read the full guide →</span>
+        </div>
+      </a>
+
+      <a href="first-job-money-plan/" class="post-card">
+        <div class="post-vis v2">
+          <div class="post-vis-cluster">Build a Foundation · 9 min read</div>
+          <div class="post-vis-num">02</div>
+        </div>
+        <div class="post-body">
+          <div class="post-meta">First Paycheck · <strong>Beginner</strong></div>
+          <h2>Your First Job Money Plan. 5 Steps in Your First 90 Days.</h2>
+          <p>What to do with your first $5,000 paycheck. Set up the right way and you compound for 40 years. Set it up wrong and you spend 10 years backtracking.</p>
+          <span class="post-cta">Read the full plan →</span>
+        </div>
+      </a>
+
+      <a href="roth-ira-mistakes/" class="post-card">
+        <div class="post-vis v3">
+          <div class="post-vis-cluster">Invest the Right Way · 11 min read</div>
+          <div class="post-vis-num">03</div>
+        </div>
+        <div class="post-body">
+          <div class="post-meta">Investing · <strong>Critical</strong></div>
+          <h2>The Roth IRA Mistake Most 25-Year-Olds Make</h2>
+          <p>Three Roth IRA mistakes that cost the average twenty-something more than $200,000 over their lifetime. All three are reversible if caught early.</p>
+          <span class="post-cta">Read the full breakdown →</span>
+        </div>
+      </a>
+
+      <div class="post-card" style="background: var(--bone); border: 2px dashed var(--line); display: flex; align-items: center; justify-content: center; padding: 60px 32px;">
+        <div style="text-align: center;">
+          <div style="font-family: 'Source Serif 4', serif; font-size: 28px; color: var(--navy); margin-bottom: 12px; font-weight: 600;">More posts shipping weekly</div>
+          <p style="color: var(--ink-soft); font-size: 15px; margin-bottom: 20px;">8 more cornerstone posts queued for the next 30 days. Join the newsletter to get them first.</p>
+          <a href="../#newsletter" class="cta-btn" style="display: inline-block; padding: 12px 24px;">Join Newsletter →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-brand">Ravi <span>Wadan</span></div>
+    <p>© 2026 Ravi Wadan · Site by AG1 Consulting</p>
+    <p style="margin-top: 12px;"><a href="../">← Back to homepage</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

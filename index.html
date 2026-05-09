@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ravi Wadan. Personal Finance Education. Plain-English Money Strategy.</title>
+  <meta name="description" content="Former institutional investor turned finance educator. Ravi Wadan teaches the same strategies hedge funds use, in plain English, to 500,000+ followers. Free guides, blog, and 1:1 coaching.">
+  <meta property="og:title" content="Ravi Wadan. Personal Finance Education.">
+  <meta property="og:description" content="Former institutional investor. Now teaching personal finance in plain English to 500K+ followers.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Source+Serif+4:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ravi Wadan",
+    "url": "https://andrei170.github.io/ravi-wadan-demo/",
+    "jobTitle": "Personal Finance Educator",
+    "worksFor": {"@type": "Organization", "name": "DriveMatch.com"},
+    "description": "Former institutional investor with 10+ years on Wall Street, now teaching personal finance to 500,000+ followers across Instagram, TikTok, YouTube, and X.",
+    "sameAs": [
+      "https://www.instagram.com/raviwadan/",
+      "https://www.tiktok.com/@raviwadan",
+      "https://www.youtube.com/@RaviWadan",
+      "https://x.com/raviwadan",
+      "https://www.linkedin.com/in/raviwadan/"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --navy: #0E1B2C;
+      --navy-soft: #1B2A40;
+      --emerald: #10B981;
+      --emerald-deep: #047857;
+      --cream: #FAF9F5;
+      --bone: #F0EDE3;
+      --ink: #111827;
+      --ink-soft: #4B5563;
+      --line: #E5E0D2;
+      --gold: #D4A954;
+      --white: #FFFFFF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--ink); background: var(--cream);
+      line-height: 1.6; -webkit-font-smoothing: antialiased;
+    }
+    .serif { font-family: 'Source Serif 4', serif; }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; height: auto; display: block; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+    header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(250, 249, 245, 0.95); backdrop-filter: blur(8px);
+      padding: 16px 0; border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand {
+      color: var(--navy); font-family: 'Source Serif 4', serif;
+      font-size: 22px; font-weight: 700; letter-spacing: -0.5px;
+    }
+    .brand span { color: var(--emerald); }
+    .nav-links { display: flex; gap: 28px; font-size: 14px; font-weight: 500; }
+    .nav-links a { color: var(--ink); transition: color 0.2s; }
+    .nav-links a:hover { color: var(--emerald); }
+    .cta-btn {
+      background: var(--emerald); color: var(--white);
+      padding: 10px 20px; border-radius: 6px;
+      font-size: 14px; font-weight: 600; transition: all 0.2s;
+      display: inline-block; border: 1px solid var(--emerald);
+    }
+    .cta-btn:hover { background: var(--emerald-deep); border-color: var(--emerald-deep); }
+    .cta-btn-outline { background: transparent; color: var(--navy); border-color: var(--navy); }
+    .cta-btn-outline:hover { background: var(--navy); color: var(--white); }
+    @media (max-width: 900px) { .nav-links { display: none; } }
+
+    .hero {
+      padding: 80px 0 100px;
+      background: linear-gradient(135deg, var(--cream) 0%, var(--bone) 100%);
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute; top: -200px; right: -200px;
+      width: 600px; height: 600px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(16, 185, 129, 0.1) 0%, transparent 70%);
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 56px; align-items: center; position: relative; }
+    @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; gap: 48px; } }
+    .hero-eyebrow {
+      display: inline-block; padding: 6px 14px; border-radius: 99px;
+      background: rgba(16, 185, 129, 0.12); color: var(--emerald-deep);
+      font-size: 12px; font-weight: 600; letter-spacing: 1px;
+      margin-bottom: 24px;
+    }
+    .hero h1 {
+      font-family: 'Source Serif 4', serif; font-weight: 600;
+      font-size: clamp(40px, 5.5vw, 68px); line-height: 1.05; color: var(--navy);
+      margin-bottom: 24px; letter-spacing: -0.5px;
+    }
+    .hero h1 em { color: var(--emerald); font-style: italic; }
+    .hero-sub {
+      font-size: 19px; color: var(--ink-soft);
+      margin-bottom: 32px; max-width: 540px;
+    }
+    .hero-stats {
+      display: flex; gap: 32px; margin-bottom: 36px;
+      padding: 20px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    }
+    .hero-stat .num {
+      font-family: 'Source Serif 4', serif; font-size: 28px; font-weight: 700;
+      color: var(--navy); line-height: 1; display: block;
+    }
+    .hero-stat .lbl { font-size: 12px; color: var(--ink-soft); margin-top: 4px; letter-spacing: 0.5px; }
+
+    .email-form {
+      display: flex; gap: 8px; max-width: 480px; flex-wrap: wrap;
+    }
+    .email-form input {
+      flex: 1; min-width: 200px;
+      padding: 14px 18px; border: 1px solid var(--line); border-radius: 6px;
+      font-family: inherit; font-size: 15px; background: var(--white);
+    }
+    .email-form input:focus { outline: 2px solid var(--emerald); border-color: var(--emerald); }
+    .email-form button {
+      padding: 14px 24px; background: var(--navy); color: var(--white);
+      border: none; border-radius: 6px; font-family: inherit; font-size: 15px;
+      font-weight: 600; cursor: pointer; transition: all 0.2s;
+    }
+    .email-form button:hover { background: var(--emerald); }
+    .email-note { font-size: 12px; color: var(--ink-soft); margin-top: 10px; }
+
+    .hero-vis {
+      aspect-ratio: 4/5;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-soft) 100%);
+      border-radius: 12px; padding: 48px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; color: var(--white); position: relative; overflow: hidden;
+      box-shadow: 0 30px 60px rgba(14, 27, 44, 0.3);
+    }
+    .hero-vis::before {
+      content: ''; position: absolute; inset: 0;
+      background: radial-gradient(circle at 30% 20%, rgba(16, 185, 129, 0.2) 0%, transparent 60%);
+    }
+    .hero-vis-mark {
+      font-family: 'Source Serif 4', serif; font-size: 96px; font-weight: 700;
+      line-height: 1; letter-spacing: -3px; color: var(--emerald);
+      position: relative;
+    }
+    .hero-vis-text {
+      position: relative; margin-top: 24px;
+    }
+    .hero-vis-name { font-family: 'Source Serif 4', serif; font-size: 22px; font-weight: 600; }
+    .hero-vis-title { font-size: 13px; opacity: 0.7; letter-spacing: 1.5px; text-transform: uppercase; margin-top: 6px; }
+    .hero-vis-rule { width: 60px; height: 2px; background: var(--emerald); margin: 28px auto; }
+    .hero-vis-credo { font-family: 'Source Serif 4', serif; font-style: italic; font-size: 16px; opacity: 0.85; }
+
+    .trust-bar { background: var(--white); padding: 32px 0; border-bottom: 1px solid var(--line); }
+    .trust-content {
+      display: flex; align-items: center; justify-content: center; gap: 48px;
+      flex-wrap: wrap; text-align: center;
+    }
+    .trust-label { font-size: 12px; color: var(--ink-soft); letter-spacing: 1.5px; text-transform: uppercase; }
+    .trust-platforms { display: flex; gap: 32px; flex-wrap: wrap; align-items: center; }
+    .trust-platform { font-family: 'Source Serif 4', serif; color: var(--navy); font-weight: 600; font-size: 16px; }
+    .trust-platform strong { color: var(--emerald); }
+
+    section { padding: 100px 0; }
+    .section-header { text-align: center; max-width: 720px; margin: 0 auto 64px; }
+    .section-eyebrow {
+      display: inline-block; padding: 4px 12px; border-radius: 99px;
+      background: rgba(16, 185, 129, 0.12); color: var(--emerald-deep);
+      font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .section-title {
+      font-family: 'Source Serif 4', serif; font-weight: 600;
+      font-size: clamp(34px, 4.5vw, 52px); line-height: 1.1; color: var(--navy);
+      margin-bottom: 16px; letter-spacing: -0.5px;
+    }
+    .section-sub { font-size: 18px; color: var(--ink-soft); }
+
+    .pillars-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+    @media (max-width: 900px) { .pillars-grid { grid-template-columns: 1fr; } }
+    .pillar {
+      background: var(--white); padding: 40px 32px; border-radius: 12px;
+      border: 1px solid var(--line); transition: all 0.3s;
+    }
+    .pillar:hover { border-color: var(--emerald); transform: translateY(-4px); box-shadow: 0 16px 40px rgba(14, 27, 44, 0.08); }
+    .pillar-num {
+      font-family: 'Source Serif 4', serif; font-size: 56px; font-weight: 700;
+      color: var(--emerald); line-height: 1; margin-bottom: 16px;
+    }
+    .pillar h3 {
+      font-family: 'Source Serif 4', serif; font-size: 26px; font-weight: 600;
+      color: var(--navy); margin-bottom: 12px;
+    }
+    .pillar p { color: var(--ink-soft); font-size: 15px; margin-bottom: 20px; }
+    .pillar ul { list-style: none; }
+    .pillar li {
+      font-size: 14px; color: var(--ink); padding: 8px 0;
+      border-top: 1px solid var(--line);
+    }
+    .pillar li::before { content: '↗ '; color: var(--emerald); font-weight: 700; }
+
+    .featured { background: var(--bone); }
+    .featured-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    @media (max-width: 900px) { .featured-grid { grid-template-columns: 1fr; } }
+    .post-card {
+      background: var(--white); border-radius: 12px; overflow: hidden;
+      transition: all 0.3s; border: 1px solid var(--line);
+    }
+    .post-card:hover { border-color: var(--emerald); transform: translateY(-4px); box-shadow: 0 16px 40px rgba(14, 27, 44, 0.1); }
+    .post-vis {
+      aspect-ratio: 16/9; padding: 32px 28px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .post-vis.v1 { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-soft) 100%); color: var(--white); }
+    .post-vis.v2 { background: linear-gradient(135deg, var(--emerald) 0%, var(--emerald-deep) 100%); color: var(--white); }
+    .post-vis.v3 { background: linear-gradient(135deg, var(--gold) 0%, #A8843E 100%); color: var(--white); }
+    .post-vis-num {
+      font-family: 'Source Serif 4', serif; font-size: 64px; font-weight: 700;
+      line-height: 1; opacity: 0.4;
+    }
+    .post-vis-cluster {
+      font-size: 11px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; opacity: 0.85;
+    }
+    .post-body { padding: 28px; }
+    .post-meta {
+      display: flex; gap: 16px; font-size: 12px; color: var(--ink-soft);
+      letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 14px;
+    }
+    .post-meta strong { color: var(--emerald-deep); }
+    .post-card h3 {
+      font-family: 'Source Serif 4', serif; font-size: 22px; font-weight: 600;
+      color: var(--navy); margin-bottom: 12px; line-height: 1.3;
+    }
+    .post-card p { color: var(--ink-soft); font-size: 15px; margin-bottom: 20px; }
+    .post-cta {
+      font-size: 13px; font-weight: 600; letter-spacing: 0.5px;
+      color: var(--emerald-deep);
+    }
+
+    .about { background: var(--navy); color: var(--white); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 64px; align-items: center; }
+    @media (max-width: 900px) { .about-grid { grid-template-columns: 1fr; } }
+    .about-img {
+      aspect-ratio: 4/5;
+      background: linear-gradient(135deg, var(--emerald) 0%, var(--emerald-deep) 100%);
+      border-radius: 12px; padding: 48px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+    }
+    .about-img-mark {
+      font-family: 'Source Serif 4', serif; font-size: 120px; font-weight: 700;
+      line-height: 1; letter-spacing: -4px; color: var(--white);
+    }
+    .about-img-name { font-family: 'Source Serif 4', serif; font-size: 24px; margin-top: 20px; color: var(--white); font-weight: 600; }
+    .about-img-rule { width: 60px; height: 2px; background: var(--white); opacity: 0.5; margin: 20px 0 12px; }
+    .about-img-title { font-size: 13px; letter-spacing: 2px; opacity: 0.85; text-transform: uppercase; color: var(--white); }
+    .about h2 {
+      font-family: 'Source Serif 4', serif; font-weight: 600;
+      font-size: clamp(34px, 4.5vw, 50px); line-height: 1.1; color: var(--white);
+      margin-bottom: 24px; letter-spacing: -0.5px;
+    }
+    .about h2 em { color: var(--emerald); font-style: italic; }
+    .about p { font-size: 17px; color: rgba(255,255,255,0.85); margin-bottom: 16px; }
+    .about-quote {
+      font-family: 'Source Serif 4', serif; font-style: italic;
+      font-size: 22px; color: var(--emerald); padding: 28px 0;
+      border-top: 1px solid rgba(16, 185, 129, 0.3);
+      border-bottom: 1px solid rgba(16, 185, 129, 0.3);
+      margin: 32px 0;
+    }
+    .about-credentials {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 32px;
+    }
+    @media (max-width: 600px) { .about-credentials { grid-template-columns: 1fr; gap: 16px; } }
+    .credential strong {
+      display: block; font-family: 'Source Serif 4', serif; font-size: 24px;
+      color: var(--emerald); font-weight: 700; margin-bottom: 6px;
+    }
+    .credential span { font-size: 13px; color: rgba(255,255,255,0.7); letter-spacing: 0.5px; }
+
+    .resources { background: var(--white); }
+    .resources-cta {
+      background: var(--cream); border: 2px dashed var(--emerald);
+      border-radius: 12px; padding: 56px 48px;
+      display: grid; grid-template-columns: 1.5fr 1fr; gap: 48px; align-items: center;
+    }
+    @media (max-width: 900px) { .resources-cta { grid-template-columns: 1fr; gap: 32px; } }
+    .resources-cta h3 {
+      font-family: 'Source Serif 4', serif; font-size: 32px; font-weight: 600;
+      color: var(--navy); margin-bottom: 14px; letter-spacing: -0.3px;
+    }
+    .resources-cta h3 em { color: var(--emerald); font-style: italic; }
+    .resources-cta p { color: var(--ink-soft); font-size: 16px; margin-bottom: 12px; }
+    .resources-list { list-style: none; }
+    .resources-list li {
+      padding: 8px 0; font-size: 14px; color: var(--ink);
+    }
+    .resources-list li::before { content: '✓ '; color: var(--emerald); font-weight: 700; }
+
+    .coaching { background: linear-gradient(135deg, var(--navy) 0%, var(--emerald-deep) 100%); color: var(--white); text-align: center; padding: 100px 0; }
+    .coaching h2 {
+      font-family: 'Source Serif 4', serif; font-weight: 600;
+      font-size: clamp(36px, 5vw, 56px); line-height: 1.1;
+      margin-bottom: 16px; letter-spacing: -0.5px;
+    }
+    .coaching h2 em { color: var(--emerald); font-style: italic; }
+    .coaching p {
+      font-size: 19px; color: rgba(255,255,255,0.9);
+      max-width: 640px; margin: 0 auto 40px;
+    }
+    .coaching-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; align-items: center; }
+    .coaching-cta {
+      background: var(--white); color: var(--navy);
+      padding: 16px 32px; border-radius: 6px;
+      font-size: 15px; font-weight: 600; transition: all 0.2s;
+      border: 2px solid var(--white);
+    }
+    .coaching-cta:hover { background: var(--emerald); border-color: var(--emerald); color: var(--white); }
+    .coaching-secondary {
+      color: var(--white); padding: 16px 32px; border-radius: 6px;
+      font-size: 15px; font-weight: 600; border: 2px solid rgba(255,255,255,0.3);
+      transition: all 0.2s;
+    }
+    .coaching-secondary:hover { background: rgba(255,255,255,0.1); border-color: var(--white); }
+
+    footer { background: #050B14; color: rgba(255,255,255,0.65); padding: 60px 0 28px; }
+    .foot-grid {
+      display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 48px;
+    }
+    @media (max-width: 900px) { .foot-grid { grid-template-columns: 1fr 1fr; gap: 32px; } }
+    @media (max-width: 540px) { .foot-grid { grid-template-columns: 1fr; } }
+    footer h5 {
+      color: var(--emerald); font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+      margin-bottom: 16px; font-weight: 600;
+    }
+    footer ul { list-style: none; }
+    footer li { margin-bottom: 8px; font-size: 14px; }
+    .foot-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1); padding-top: 24px;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; font-size: 13px;
+    }
+    .foot-brand {
+      font-family: 'Source Serif 4', serif; font-size: 24px;
+      color: var(--white); margin-bottom: 8px; font-weight: 700;
+    }
+    .foot-brand span { color: var(--emerald); }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#" class="brand">Ravi <span>Wadan</span></a>
+    <nav class="nav-links">
+      <a href="#blog">Free Resources</a>
+      <a href="blog/">Blog</a>
+      <a href="#about">About</a>
+      <a href="#analysis">SEO Analysis</a>
+      <a href="#coaching">Coaching</a>
+    </nav>
+    <a href="#newsletter" class="cta-btn">Join Newsletter</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="hero-eyebrow">Personal Finance Education · 500K+ Followers</div>
+      <h1>Wall Street strategies. <em>Plain English.</em> For the rest of us.</h1>
+      <p class="hero-sub">Hi, I'm Ravi. I spent ten years working in institutional investing, watching hedge funds and family offices use playbooks regular people never see. I quit to teach those same playbooks in a way you can actually use. Free. Weekly. No hype.</p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="num">500K+</span>
+          <span class="lbl">Followers across IG, TikTok, YouTube, X</span>
+        </div>
+        <div class="hero-stat">
+          <span class="num">10 yrs</span>
+          <span class="lbl">Institutional Investing</span>
+        </div>
+        <div class="hero-stat">
+          <span class="num">Weekly</span>
+          <span class="lbl">Free Newsletter</span>
+        </div>
+      </div>
+      <form class="email-form" id="newsletter">
+        <input type="email" placeholder="Your email" required>
+        <button type="submit">Join Free</button>
+      </form>
+      <p class="email-note">One issue per week. Unsubscribe anytime. No selling, no spam.</p>
+    </div>
+    <div class="hero-vis">
+      <div class="hero-vis-mark">RW</div>
+      <div class="hero-vis-text">
+        <div class="hero-vis-name">Ravi Wadan</div>
+        <div class="hero-vis-title">Finance Education</div>
+        <div class="hero-vis-rule"></div>
+        <div class="hero-vis-credo">"Math first. Hype never."</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust-bar">
+  <div class="container trust-content">
+    <span class="trust-label">As seen on</span>
+    <div class="trust-platforms">
+      <span class="trust-platform">Instagram <strong>183K</strong></span>
+      <span class="trust-platform">TikTok <strong>175K</strong></span>
+      <span class="trust-platform">YouTube <strong>78K</strong></span>
+      <span class="trust-platform">X <strong>42K</strong></span>
+      <span class="trust-platform">Facebook <strong>22K</strong></span>
+    </div>
+  </div>
+</div>
+
+<section id="pillars">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">What I Teach</div>
+      <h2 class="section-title">Three categories. No nonsense.</h2>
+      <p class="section-sub">Everything I publish lands inside one of these three pillars. Pick the one closest to where you are right now.</p>
+    </div>
+
+    <div class="pillars-grid">
+      <div class="pillar">
+        <div class="pillar-num">01</div>
+        <h3>Build a Foundation</h3>
+        <p>The first $10K. The right credit card. The emergency fund math. The boring stuff that quietly compounds for the rest of your life.</p>
+        <ul>
+          <li>How much emergency fund</li>
+          <li>First credit card strategy</li>
+          <li>Pay off debt vs invest</li>
+          <li>HYSA breakdown</li>
+        </ul>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-num">02</div>
+        <h3>Invest the Right Way</h3>
+        <p>Roth IRA. 401k matching. Index funds vs stock picking. Tax-advantaged accounts the IRS will never tell you about.</p>
+        <ul>
+          <li>Roth IRA rules and mistakes</li>
+          <li>401k matching math</li>
+          <li>VTI vs VOO vs everything</li>
+          <li>Backdoor Roth strategy</li>
+        </ul>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-num">03</div>
+        <h3>Build Real Wealth</h3>
+        <p>Retirement benchmarks by age. Buying your first home. Starting a side income. Negotiating salary. The decisions that compound to seven figures.</p>
+        <ul>
+          <li>Retirement savings benchmarks</li>
+          <li>First home down payment math</li>
+          <li>Negotiating your salary</li>
+          <li>Side income tax strategy</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="blog" class="featured">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Free Cornerstone Posts</div>
+      <h2 class="section-title">The three most-asked finance questions, answered.</h2>
+      <p class="section-sub">Each post is a complete reference. Bookmark them. Come back as your situation changes.</p>
+    </div>
+
+    <div class="featured-grid">
+      <a href="blog/retirement-savings-by-age/" class="post-card">
+        <div class="post-vis v1">
+          <div class="post-vis-cluster">Build Real Wealth · 12 min read</div>
+          <div class="post-vis-num">01</div>
+        </div>
+        <div class="post-body">
+          <div class="post-meta">Retirement Strategy · <strong>Most Read</strong></div>
+          <h3>How Much You Should Have Saved at 30, 40, and 50 (Real Benchmarks)</h3>
+          <p>The median 30-year-old has $92K saved. The average is $275K. What the gap really means and what to do about it.</p>
+          <span class="post-cta">Read the full guide →</span>
+        </div>
+      </a>
+
+      <a href="blog/first-job-money-plan/" class="post-card">
+        <div class="post-vis v2">
+          <div class="post-vis-cluster">Build a Foundation · 9 min read</div>
+          <div class="post-vis-num">02</div>
+        </div>
+        <div class="post-body">
+          <div class="post-meta">First Paycheck · <strong>Beginner</strong></div>
+          <h3>Your First Job Money Plan. 5 Steps in Your First 90 Days.</h3>
+          <p>What to do with your first $5,000 paycheck. Set up the right way and you compound for 40 years. Set it up wrong and you spend 10 years backtracking.</p>
+          <span class="post-cta">Read the full plan →</span>
+        </div>
+      </a>
+
+      <a href="blog/roth-ira-mistakes/" class="post-card">
+        <div class="post-vis v3">
+          <div class="post-vis-cluster">Invest the Right Way · 11 min read</div>
+          <div class="post-vis-num">03</div>
+        </div>
+        <div class="post-body">
+          <div class="post-meta">Investing · <strong>Critical</strong></div>
+          <h3>The Roth IRA Mistake Most 25-Year-Olds Make</h3>
+          <p>Three Roth IRA mistakes that cost the average twenty-something more than $200,000 over their lifetime. All three are reversible if caught early.</p>
+          <span class="post-cta">Read the full breakdown →</span>
+        </div>
+      </a>
+    </div>
+
+    <div style="text-align: center; margin-top: 48px;">
+      <a href="blog/" class="cta-btn cta-btn-outline">Browse all posts →</a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="container about-grid">
+    <div class="about-img">
+      <div class="about-img-mark">RW</div>
+      <div class="about-img-name">Ravi Wadan</div>
+      <div class="about-img-rule"></div>
+      <div class="about-img-title">Personal Finance Educator</div>
+    </div>
+    <div>
+      <div class="section-eyebrow" style="background: rgba(16, 185, 129, 0.2); color: var(--emerald);">About Ravi</div>
+      <h2>Ten years on Wall Street. <em>One mission</em> after.</h2>
+      <p>I spent the first decade of my career working in institutional investing. Big firms. Real money. The same hedge-fund and family-office playbooks the average American never gets to see, much less use.</p>
+      <p>Then I noticed something. The strategies that work for $100M portfolios work just as well for $10K Roth IRAs. The math is identical. The only difference is access. So I quit to teach the playbooks to everyone else.</p>
+      <p>Today I publish daily on Instagram, TikTok, YouTube, and X to roughly 500,000 followers. I run DriveMatch.com on the side, helping people make smarter decisions when shopping for cars. And I take a small number of 1:1 coaching calls every month for people who want a custom plan.</p>
+      <div class="about-quote">"I don't believe in investing 'secrets.' I believe in math, time, and a few dozen rules nobody bothered to teach you."</div>
+      <div class="about-credentials">
+        <div class="credential">
+          <strong>10 yrs</strong>
+          <span>Institutional Investing</span>
+        </div>
+        <div class="credential">
+          <strong>500K+</strong>
+          <span>Followers Educated</span>
+        </div>
+        <div class="credential">
+          <strong>Seattle</strong>
+          <span>Based</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="analysis" class="resources">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Strategy Document</div>
+      <h2 class="section-title">The full SEO + content strategy doc.</h2>
+      <p class="section-sub">A 6-page strategy doc covering keyword opportunities, the 90-day content roadmap, and the structural setup that makes this site rank.</p>
+    </div>
+
+    <div class="resources-cta">
+      <div>
+        <h3>SEO + Content Strategy: <em>Finance Education Hub</em></h3>
+        <p>10 high-value keyword clusters identified. 3 cornerstone posts already production-ready. 90-day plan with 25 indexed pages by day 90, 50 by day 180, 100 by day 365.</p>
+        <ul class="resources-list">
+          <li>Keyword opportunity map (10 clusters, prioritized)</li>
+          <li>Audience persona + voice profile</li>
+          <li>Technical SEO setup checklist</li>
+          <li>90/180/365-day milestone targets</li>
+          <li>Confidence and evidence breakdown</li>
+        </ul>
+      </div>
+      <div style="text-align: center;">
+        <a href="#analysis-doc" id="analysis-doc-link" class="cta-btn" style="display: inline-block; padding: 16px 32px; font-size: 15px;">Open Strategy Doc →</a>
+        <p style="font-size: 12px; color: var(--ink-soft); margin-top: 12px;">Opens in Google Docs</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="coaching" class="coaching">
+  <div class="container">
+    <h2>Want a custom plan? <em>Book a coaching call.</em></h2>
+    <p>I take a small number of 1:1 coaching calls every month. We map your full picture (income, debt, savings, goals) and build a custom 12-month plan in 60 minutes. No upsell. No package. One call, one plan.</p>
+    <div class="coaching-actions">
+      <a href="https://stan.store/raviwadan" class="coaching-cta">Book a Coaching Call</a>
+      <a href="#newsletter" class="coaching-secondary">Or join the free newsletter</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Ravi <span>Wadan</span></div>
+        <p style="font-size: 14px; line-height: 1.6; margin-top: 12px;">Former institutional investor. Now teaching personal finance in plain English to 500K+ followers. Newsletter, blog, and 1:1 coaching.</p>
+      </div>
+      <div>
+        <h5>Resources</h5>
+        <ul>
+          <li><a href="blog/">Blog</a></li>
+          <li><a href="#analysis">Strategy Doc</a></li>
+          <li><a href="#newsletter">Newsletter</a></li>
+          <li><a href="#coaching">Coaching</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Topics</h5>
+        <ul>
+          <li><a href="blog/retirement-savings-by-age/">Retirement Savings</a></li>
+          <li><a href="blog/first-job-money-plan/">First Job Plan</a></li>
+          <li><a href="blog/roth-ira-mistakes/">Roth IRA Strategy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Connect</h5>
+        <ul>
+          <li><a href="https://www.instagram.com/raviwadan/">Instagram</a></li>
+          <li><a href="https://www.tiktok.com/@raviwadan">TikTok</a></li>
+          <li><a href="https://www.youtube.com/@RaviWadan">YouTube</a></li>
+          <li><a href="https://x.com/raviwadan">X</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 Ravi Wadan. All rights reserved.</div>
+      <div>Site by AG1 Consulting</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.email-form').forEach(form => {
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      alert('Demo form. Integrate with ConvertKit / Beehiiv / Substack on launch.');
+    });
+  });
+</script>
+
+</body>
+</html>
